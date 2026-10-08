@@ -11,11 +11,13 @@ import About from "./components/About/About.jsx"
 import Resume from './components/Resume/Resume';
 import Project from './components/Project/Projects.jsx';
 import Contact from './components/Contact/Contact.jsx';
+import RouteMeta from "./seo/RouteMeta.jsx";
 
 function App() {
   return (
     <div className="App min-h-screen">
       <Router>
+        <RouteMeta/>
         <Navbar/>
         <Routes>
           <Route path="/" element={<Home />} />

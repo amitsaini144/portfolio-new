@@ -8,32 +8,32 @@ const ProjectData = [
     {
         title: "PeerLink",
         description:
-        "A peer-to-peer video calling app built with Next.js, WebRTC and WebSockets. See who's online and start a video or audio call directly from the browser — a custom WebSocket signaling server handles connection setup while WebRTC carries the media peer-to-peer, with Clerk auth and real-time presence.",
-        tech: ["Next.js", "WebRTC", "WebSocket", "Socket.io", "Clerk"],
+        "A video meeting app for up to 6 people, with screen sharing and in-browser 1080p recording. Calls run peer-to-peer over WebRTC, recordings stay on your device, and you can join with an account or as a guest.",
+        tech: ["Next.js", "TypeScript", "WebRTC", "WebSockets", "Node.js", "Clerk"],
         image: peerlink,
         githubLink: "https://github.com/amitsaini144/peer-link",
         liveLink: "https://peerlink.amit144.com/",
         categories: ["Web"],
     },
-     {
-        title: "Code Buddy",
-        description:
-        "A Supermaven/Copilot-style inline autocomplete extension for VS Code that runs entirely on a model you control — no subscription, no telemetry, no vendor lock-in. Point it at a local Ollama server or any OpenAI-compatible / Mistral FIM endpoint. Watches your cursor, sends fill-in-the-middle context to the model, and renders the suggestion as inline ghost text.",
-        tech: ["TypeScript", "VS Code Extension API", "Ollama", "FIM"],
-        image: null,
-        iconImage: codeBuddy,
-        githubLink: "https://github.com/amitsaini144/code-buddy",
-        categories: ["AI"],
-    },
     {
         title: "A17",
         description:
-        "A premium tech and lifestyle ecommerce store — product catalog organized by category, a featured products section, a tech-focused blog, and newsletter signup, built as a fast, prerendered Next.js storefront.",
-        tech: ["Next.js", "TypeScript", "Tailwind CSS"],
+        "A full-stack online store with cart, checkout and order history. Includes Razorpay payments (test mode), secure login with JWT cookies, and a FastAPI backend with 80+ tests.",
+        tech: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "AWS", "Docker"],
         image: a17,
         githubLink: "https://github.com/amitsaini144/a17",
         liveLink: "https://a17.amit144.com/",
         categories: ["Web"],
+    },
+    {
+        title: "Solagram",
+        description:
+        "A Solana-based social app with an Anchor/Rust on-chain program managing user profiles, posts, comments, reactions and follows, paired with a Next.js frontend. Users create on-chain profiles, post media and content, react and comment, and follow/unfollow — all stored directly on-chain.",
+        tech: ["Solana", "Anchor", "Rust", "Next.js"],
+        image: solagram,
+        githubLink: "https://github.com/amitsaini144/solagram",
+        liveLink: "https://solagram.amit144.com/",
+        categories: ["Blockchain", "Web"],
     },
     {
         title: "DePIN x402",
@@ -45,15 +45,15 @@ const ProjectData = [
         liveLink: "https://x402.amit144.com/",
         categories: ["Blockchain", "Web"],
     },
-    {
-        title: "Solagram",
+     {
+        title: "Code Buddy",
         description:
-        "A Solana-based social app with an Anchor/Rust on-chain program managing user profiles, posts, comments, reactions and follows, paired with a Next.js frontend. Users create on-chain profiles, post media and content, react and comment, and follow/unfollow — all stored directly on-chain.",
-        tech: ["Solana", "Anchor", "Rust", "Next.js"],
-        image: solagram,
-        githubLink: "https://github.com/amitsaini144/solagram",
-        liveLink: "https://solagram.amit144.com/",
-        categories: ["Blockchain", "Web"],
+        "A Supermaven/Copilot-style inline autocomplete extension for VS Code that runs entirely on a model you control — no subscription, no telemetry, no vendor lock-in. Point it at a local Ollama server or any OpenAI-compatible / Mistral FIM endpoint. Watches your cursor, sends fill-in-the-middle context to the model, and renders the suggestion as inline ghost text.",
+        tech: ["TypeScript", "VS Code Extension API", "Ollama", "FIM"],
+        image: null,
+        iconImage: codeBuddy,
+        githubLink: "https://github.com/amitsaini144/code-buddy",
+        categories: ["AI"],
     },
 ]
 
